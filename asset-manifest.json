@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/IFMGDesFrontIIFinanceVision/static/css/main.893d6ada.css",
+    "main.js": "/IFMGDesFrontIIFinanceVision/static/js/main.f851a823.js",
+    "static/js/453.295cd72f.chunk.js": "/IFMGDesFrontIIFinanceVision/static/js/453.295cd72f.chunk.js",
+    "index.html": "/IFMGDesFrontIIFinanceVision/index.html",
+    "main.893d6ada.css.map": "/IFMGDesFrontIIFinanceVision/static/css/main.893d6ada.css.map",
+    "main.f851a823.js.map": "/IFMGDesFrontIIFinanceVision/static/js/main.f851a823.js.map",
+    "453.295cd72f.chunk.js.map": "/IFMGDesFrontIIFinanceVision/static/js/453.295cd72f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.893d6ada.css",
+    "static/js/main.f851a823.js"
+  ]
+}
